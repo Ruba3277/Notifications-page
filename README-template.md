@@ -13,7 +13,7 @@ A responsive notifications page built as part of a Frontend Mentor challenge. Th
 
 ## Screenshot
 
-![Notifications Page](./assets/images/screenshot.png)
+![Notifications Page](./assets/images/Screenshot%202026-12-19%20150925.png)
 
 ## Built With
 
