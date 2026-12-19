@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;800&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Notifications page</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  
+</head>
+<body>
+  
+  <main class="notifications-container">
+    <!-- Header -->
+    <header class="notifications-header">
+      <div class="notifications-title">
+        <h1>Notifications</h1>
+        <span class="notification-count" aria-label="3 unread notifications">3</span>
+      </div>
+      <button type="button" class="mark-all-read" >Mark all as read</button>
+    </header>
+    <!-- Notifications List -->
+    <section class="notifications-list" ria-labelledby="notifications-heading">
+      <!-- Notification 1 -->
+      <article class="notification-card unread">
+        <img class="notification-avatar" src="./assets/images/avatar-mark-webber.webp" alt="Mark Webber">
+        <div class="notification-content">
+          <p class="notification-message"><strong>Mark Webber</strong> reacted to your recent post
+          <a href="#" class="notification-link">My first tournament today!</a><span class="unread-indicator"></span></p>
+          <span class="notification-time">1m ago</span>
+        </div>
+        
+      </article>
+      <!-- Notification 2 -->
+      <article class="notification-card unread">
+        <img class="notification-avatar" src="./assets/images/avatar-angela-gray.webp" alt="Angela Gray">
+        <div class="notification-content">
+          <p class="notification-message">
+            <strong>Angela Gray</strong> followed you <span class="unread-indicator"></span>
+          </p>
+          <span class="notification-time">5m ago</span>
+        </div>
+        
+      </article>
+       <!-- Notification 3 -->
+      <article class="notification-card unread">
+        <img class="notification-avatar" src="./assets/images/avatar-jacob-thompson.webp" alt="Jacob Thompson">
+        <div class="notification-content">
+          <p class="notification-message">
+            <strong>Jacob Thompson</strong> has joined your group
+            <a href="#" class="notification-link group-link">Chess Club</a><span class="unread-indicator"></span>
+          </p>
+          <span class="notification-time">1 day ago</span>
+        </div>
+        
+      </article>
+      <!-- Notification 4 -->
+      <article class="notification-card read">
+        <img class="notification-avatar" src="./assets/images/avatar-rizky-hasanuddin.webp" alt="Rizky Hasanuddin">
+        <div class="notification-content">
+          <p class="notification-message"><strong>Rizky Hasanuddin</strong> sent you a private message</p>
+          <span class="notification-time">5 days ago</span>
+          <div class="private-message">Hello, thanks for setting up the Chess Club. I've been a member for a few weeks now and I'm already having lots of fun and improving my game.</div>
+        </div>
+      </article>
+      <!-- Notification 5 -->
+      <article class="notification-card read">
+        <img class="notification-avatar" src="./assets/images/avatar-kimberly-smith.webp" alt="Kimberly Smith">
+        <div class="notification-content">
+          <p> <strong>Kimberly Smith </strong>commented on your picture</p>
+          <span class="notification-time">1week ago</span>
+        </div>
+        <img class="notification-picture" src="./assets/images/image-chess.webp" alt="Chess game">
+      </article>  
+       <!-- Notification 6 -->
+      <article class="notification-card read">
+        <img class="notification-avatar" src="./assets/images/avatar-nathan-peterson.webp" alt="Nathan Peterson">
+        <div class="notification-content">
+          <p> <strong>Nathan Peterson</strong>reacted to your recent post
+            <a href="#" class="notification-link">5 end-game strategies to increase your win rate</a>
+          </p>
+          <span class="notification-time">2weeks ago</span>
+        </div>
+      </article>
+      <!-- Notification 7 -->
+      <article class="notification-card read">
+        <img class="notification-avatar" src="./assets/images/avatar-anna-kim.webp" alt="Anna Kim">
+        <div class="notification-content">
+          <p class="notification-message">
+            <strong>Anna Kim</strong> left the group
+            <a href="#" class="notification-link group-link">Chess Club</a>
+          </p>
+          <span class="notification-time">2weeks ago</span>
+        </div>
+        
+      </article>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
+<!--Notifications 3
+
+  Mark all as read
+
+  Mark Webber reacted to your recent post My first tournament today!
+  1m ago
+
+  Angela Gray followed you
+  5m ago
+
+  Jacob Thompson has joined your group Chess Club
+  1 day ago
+
+  Rizky Hasanuddin sent you a private message
+  5 days ago
+  Hello, thanks for setting up the Chess Club. I've been a member for a few weeks now and 
+  I'm already having lots of fun and improving my game.
+
+  Kimberly Smith commented on your picture
+  1 week ago
+
+  Nathan Peterson reacted to your recent post 5 end-game strategies to increase your win rate
+  2 weeks ago
+
+  Anna Kim left the group Chess Club
+  2 weeks ago-->
